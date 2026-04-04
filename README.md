@@ -24,4 +24,4 @@ This project aims to build a knowledge graph from product documentation. The goa
 
 ## Project Demo
 -  Here is a quick demonstration of the project workflow and features:
-🔗 Demo Link: (https://drive.google.com/file/d/1hEfHIMFBMV-DMxAZyrSKBp_e30vycYqh/view?usp=sharing)
+-  🔗 Demo Link: (https://drive.google.com/file/d/1hEfHIMFBMV-DMxAZyrSKBp_e30vycYqh/view?usp=sharing)
