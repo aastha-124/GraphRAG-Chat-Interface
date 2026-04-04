@@ -21,4 +21,7 @@ This project aims to build a knowledge graph from product documentation. The goa
 ## Project Structure
 -   `/docs`: Contains the documentation in Markdown format.
 -   `README.md`: This file - provides an overview of the project.
->>>>>>> 0680ce0 (Updated project files)
+
+## Project Demo
+-  Here is a quick demonstration of the project workflow and features:
+🔗 Demo Link: (https://drive.google.com/file/d/1hEfHIMFBMV-DMxAZyrSKBp_e30vycYqh/view?usp=sharing)
