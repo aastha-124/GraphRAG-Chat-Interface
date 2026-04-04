@@ -1,6 +1,6 @@
-<<<<<<< HEAD
+
 # GraphRAG-Chat-Interface
-=======
+
 # Project: Graph-RAG Based Chat Interface 
 
 This project aims to build a knowledge graph from product documentation. The goal is to parse documentation, ingest it into a Neo4j graph database, identify semantic relationships, and build a retriever to query the graph and expose it through a GraphRAG based chat interface.
