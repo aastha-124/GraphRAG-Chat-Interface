@@ -1,0 +1,7 @@
+{
+  "name": "legacy-metrics",
+  "type": "file",
+  "content": "---\ntitle: Legacy metrics\n---\n\nH1: Legacy metrics\n\nMetabase upgraded  starting in version 51.\n\nIf you're upgrading from Metabase 50 or earlier, all of your existing metrics will be migrated to the new metrics, which you can find in the Migrated Metrics V1 collection with curate access only for admins. You can leave the metrics there, or move them into different collections.\n\nH2: What's new with metrics\n\nL1: Anyone can create a new metric.\nL1: Metrics can be stored (and pinned) to collections.\nL1: If you have curate access to the collection, you can edit a metric in that collection.\nL1: You can explore metrics in your Metabase in the data browser.",
+  "children": [],
+  "path": "data-modeling/legacy-metrics.md"
+}

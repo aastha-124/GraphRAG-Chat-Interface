@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: \"Data modeling overview\"\nredirect_from:\nL1: /docs/latest/data-modeling\n---\n\nH1: Data modeling overview\n\nMetabase provides tools for organizing your data and making it easier for people to understand.\n\n##\n\nModels curate data from another table or tables from the same database to anticipate the kinds of questions people will ask of the data. You can think of them as derived tables, or a special kind of saved question meant to be used as the starting point for new questions.\n\n##\n\nPersist model results for faster loading times.\n\n##\n\nCreate metrics to define the official way to calculate important numbers for your team.\n\n##\n\nGuide people to the right data by adding display names, hiding outdated tables, configuring filter types, and more.\n\n##\n\nField types dictate how Metabase displays its data, as well as the column’s special functionality, if any.\n\n##\n\nDefine formatting and display defaults for numbers, currencies, datetimes, and more.\n\n##\n\nMetabase can unfold JSON columns into their component fields, which you can then filter on using the query builder.\n\n##\n\nAdmins can define segments to create official filters for your data.",
+  "children": [],
+  "path": "data-modeling/start.md"
+}

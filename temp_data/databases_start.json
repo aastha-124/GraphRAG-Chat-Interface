@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: Databases overview\nredirect_from:\nL1: /docs/latest/databases\n---\n\nH1: Databases overview\n\n##\n\nConnect to and manage your databases.\n\n##\n\nBundling your privileges into roles based on use cases makes it easier to manage privileges in the future.\n\n##\n\nMetabase runs different types of queries to stay up to date with your database.\n\n##\n\nLearn how to encrypt your database connection credentials at rest.\n\n##\n\nMetabase can connect to some databases by first establishing a connection to a server in between Metabase and a data warehouse, then connecting to the data warehouse using that connection as a bridge.\n\n##\n\nYou can connect your Metabase Cloud or self-hosted instance to a database using Secure Socket Layer (SSL) encryption with a certificate.\n\n##\n\nYou can set Metabase up so you can upload CSV files to a database.",
+  "children": [],
+  "path": "databases/start.md"
+}

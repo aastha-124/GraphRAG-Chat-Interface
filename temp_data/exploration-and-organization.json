@@ -1,0 +1,68 @@
+{
+  "name": "exploration-and-organization",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "exploration-and-organization/images"
+    },
+    {
+      "name": "collections",
+      "type": "file",
+      "path": "exploration-and-organization/collections.md"
+    },
+    {
+      "name": "keyboard-shortcuts",
+      "type": "file",
+      "path": "exploration-and-organization/keyboard-shortcuts.md"
+    },
+    {
+      "name": "content-verification",
+      "type": "file",
+      "path": "exploration-and-organization/content-verification.md"
+    },
+    {
+      "name": "history",
+      "type": "file",
+      "path": "exploration-and-organization/history.md"
+    },
+    {
+      "name": "uploads",
+      "type": "file",
+      "path": "exploration-and-organization/uploads.md"
+    },
+    {
+      "name": "events-and-timelines",
+      "type": "file",
+      "path": "exploration-and-organization/events-and-timelines.md"
+    },
+    {
+      "name": "data-model-reference",
+      "type": "file",
+      "path": "exploration-and-organization/data-model-reference.md"
+    },
+    {
+      "name": "x-rays",
+      "type": "file",
+      "path": "exploration-and-organization/x-rays.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "exploration-and-organization/start.md"
+    },
+    {
+      "name": "exploration",
+      "type": "file",
+      "path": "exploration-and-organization/exploration.md"
+    },
+    {
+      "name": "delete-and-restore",
+      "type": "file",
+      "path": "exploration-and-organization/delete-and-restore.md"
+    }
+  ],
+  "path": "exploration-and-organization"
+}

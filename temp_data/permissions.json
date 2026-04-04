@@ -1,0 +1,78 @@
+{
+  "name": "permissions",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "permissions/images"
+    },
+    {
+      "name": "notifications",
+      "type": "file",
+      "path": "permissions/notifications.md"
+    },
+    {
+      "name": "snippets",
+      "type": "file",
+      "path": "permissions/snippets.md"
+    },
+    {
+      "name": "application",
+      "type": "file",
+      "path": "permissions/application.md"
+    },
+    {
+      "name": "collections",
+      "type": "file",
+      "path": "permissions/collections.md"
+    },
+    {
+      "name": "data-sandbox-examples",
+      "type": "file",
+      "path": "permissions/data-sandbox-examples.md"
+    },
+    {
+      "name": "data-sandboxes",
+      "type": "file",
+      "path": "permissions/data-sandboxes.md"
+    },
+    {
+      "name": "data",
+      "type": "file",
+      "path": "permissions/data.md"
+    },
+    {
+      "name": "introduction",
+      "type": "file",
+      "path": "permissions/introduction.md"
+    },
+    {
+      "name": "embedding",
+      "type": "file",
+      "path": "permissions/embedding.md"
+    },
+    {
+      "name": "database-routing",
+      "type": "file",
+      "path": "permissions/database-routing.md"
+    },
+    {
+      "name": "no-self-service-deprecation",
+      "type": "file",
+      "path": "permissions/no-self-service-deprecation.md"
+    },
+    {
+      "name": "impersonation",
+      "type": "file",
+      "path": "permissions/impersonation.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "permissions/start.md"
+    }
+  ],
+  "path": "permissions"
+}

@@ -1,0 +1,93 @@
+{
+  "name": "visualizations",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "detail",
+      "type": "file",
+      "path": "questions/visualizations/detail.md"
+    },
+    {
+      "name": "pie-or-donut-chart",
+      "type": "file",
+      "path": "questions/visualizations/pie-or-donut-chart.md"
+    },
+    {
+      "name": "combo-chart",
+      "type": "file",
+      "path": "questions/visualizations/combo-chart.md"
+    },
+    {
+      "name": "map",
+      "type": "file",
+      "path": "questions/visualizations/map.md"
+    },
+    {
+      "name": "pivot-table",
+      "type": "file",
+      "path": "questions/visualizations/pivot-table.md"
+    },
+    {
+      "name": "visualizing-results",
+      "type": "file",
+      "path": "questions/visualizations/visualizing-results.md"
+    },
+    {
+      "name": "funnel",
+      "type": "file",
+      "path": "questions/visualizations/funnel.md"
+    },
+    {
+      "name": "sankey",
+      "type": "file",
+      "path": "questions/visualizations/sankey.md"
+    },
+    {
+      "name": "table",
+      "type": "file",
+      "path": "questions/visualizations/table.md"
+    },
+    {
+      "name": "tooltips",
+      "type": "file",
+      "path": "questions/visualizations/tooltips.md"
+    },
+    {
+      "name": "waterfall-chart",
+      "type": "file",
+      "path": "questions/visualizations/waterfall-chart.md"
+    },
+    {
+      "name": "scatterplot-or-bubble-chart",
+      "type": "file",
+      "path": "questions/visualizations/scatterplot-or-bubble-chart.md"
+    },
+    {
+      "name": "gauge",
+      "type": "file",
+      "path": "questions/visualizations/gauge.md"
+    },
+    {
+      "name": "numbers",
+      "type": "file",
+      "path": "questions/visualizations/numbers.md"
+    },
+    {
+      "name": "progress-bar",
+      "type": "file",
+      "path": "questions/visualizations/progress-bar.md"
+    },
+    {
+      "name": "trend",
+      "type": "file",
+      "path": "questions/visualizations/trend.md"
+    },
+    {
+      "name": "line-bar-and-area-charts",
+      "type": "file",
+      "path": "questions/visualizations/line-bar-and-area-charts.md"
+    }
+  ],
+  "path": "questions/visualizations"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "resources",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "introduction",
+      "type": "file",
+      "path": "util/resources/introduction.md"
+    }
+  ],
+  "path": "util/resources"
+}

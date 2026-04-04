@@ -1,0 +1,28 @@
+{
+  "name": "migrate",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "guide-pre-50",
+      "type": "file",
+      "path": "cloud/migrate/guide-pre-50.md"
+    },
+    {
+      "name": "heroku",
+      "type": "file",
+      "path": "cloud/migrate/heroku.md"
+    },
+    {
+      "name": "cloud-to-self-hosted",
+      "type": "file",
+      "path": "cloud/migrate/cloud-to-self-hosted.md"
+    },
+    {
+      "name": "guide",
+      "type": "file",
+      "path": "cloud/migrate/guide.md"
+    }
+  ],
+  "path": "cloud/migrate"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "quickstart-cli",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "components",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/quickstart-cli/components"
+    }
+  ],
+  "path": "embedding/sdk/snippets/quickstart-cli"
+}

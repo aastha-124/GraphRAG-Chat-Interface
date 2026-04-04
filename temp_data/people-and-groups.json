@@ -1,0 +1,93 @@
+{
+  "name": "people-and-groups",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "people-and-groups/images"
+    },
+    {
+      "name": "api-keys",
+      "type": "file",
+      "path": "people-and-groups/api-keys.md"
+    },
+    {
+      "name": "managing",
+      "type": "file",
+      "path": "people-and-groups/managing.md"
+    },
+    {
+      "name": "saml-auth0",
+      "type": "file",
+      "path": "people-and-groups/saml-auth0.md"
+    },
+    {
+      "name": "account-settings",
+      "type": "file",
+      "path": "people-and-groups/account-settings.md"
+    },
+    {
+      "name": "authenticating-with-jwt",
+      "type": "file",
+      "path": "people-and-groups/authenticating-with-jwt.md"
+    },
+    {
+      "name": "saml-keycloak",
+      "type": "file",
+      "path": "people-and-groups/saml-keycloak.md"
+    },
+    {
+      "name": "google-sign-in",
+      "type": "file",
+      "path": "people-and-groups/google-sign-in.md"
+    },
+    {
+      "name": "ldap",
+      "type": "file",
+      "path": "people-and-groups/ldap.md"
+    },
+    {
+      "name": "changing-password-complexity",
+      "type": "file",
+      "path": "people-and-groups/changing-password-complexity.md"
+    },
+    {
+      "name": "changing-session-expiration",
+      "type": "file",
+      "path": "people-and-groups/changing-session-expiration.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "people-and-groups/start.md"
+    },
+    {
+      "name": "user-provisioning",
+      "type": "file",
+      "path": "people-and-groups/user-provisioning.md"
+    },
+    {
+      "name": "saml-azure",
+      "type": "file",
+      "path": "people-and-groups/saml-azure.md"
+    },
+    {
+      "name": "saml-google",
+      "type": "file",
+      "path": "people-and-groups/saml-google.md"
+    },
+    {
+      "name": "saml-okta",
+      "type": "file",
+      "path": "people-and-groups/saml-okta.md"
+    },
+    {
+      "name": "authenticating-with-saml",
+      "type": "file",
+      "path": "people-and-groups/authenticating-with-saml.md"
+    }
+  ],
+  "path": "people-and-groups"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "actions",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "actions/images"
+    },
+    {
+      "name": "basic",
+      "type": "file",
+      "path": "actions/basic.md"
+    },
+    {
+      "name": "introduction",
+      "type": "file",
+      "path": "actions/introduction.md"
+    },
+    {
+      "name": "custom",
+      "type": "file",
+      "path": "actions/custom.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "actions/start.md"
+    }
+  ],
+  "path": "actions"
+}

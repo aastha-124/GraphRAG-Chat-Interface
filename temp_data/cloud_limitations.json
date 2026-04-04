@@ -1,0 +1,7 @@
+{
+  "name": "limitations",
+  "type": "file",
+  "content": "---\ntitle: \"Limitations of Metabase Cloud\"\nversion: latest\nhas_magic_breadcrumbs: true\nshow_category_breadcrumb: true\nshow_title_breadcrumb: true\ncategory: \"Cloud\"\nlayout: new-docs\nredirect_from:\nL1: /cloud/docs/limitations\n---\n\nH1: Limitation of Metabase Cloud\n\nThere are some limitations that could impact your migration to Metabase Cloud. These limitations apply to all .\n\nH2: Metabase Cloud only supports official databases\n\nMetabase Cloud only works with:\n\nL1: (with the exception of SQLite and H2).\n\nMetabase Cloud doesn't support , or file-based databases (SQLite and H2), because there's currently no file storage available.\n\nH2: Limited custom certificate support\n\nOnly some databases support custom certificates, which you can input/upload via the database connection setup user interface in your Metabase.\n\nH2: No email sender customization\n\nMetabase Cloud does not support customization of the \"from address\" for emailed reports, alerts, and other system notifications.\n\nH2: No access to application database\n\nYou won't be able to access the application database; if you want insights into how people are using your Metabase, check out .\n\nH2: Queries time out after ten minutes\n\nIf a query takes longer than ten minutes to run, it will time out.",
+  "children": [],
+  "path": "cloud/limitations.md"
+}

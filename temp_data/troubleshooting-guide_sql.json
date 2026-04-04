@@ -1,0 +1,7 @@
+{
+  "name": "sql",
+  "type": "file",
+  "content": "---\ntitle: Troubleshooting SQL questions\n---\n\nH1: Troubleshooting SQL questions\n\nH2: Incorrect results\n\nL1: .\nL1: .\nL1: .\nL1: .\nL1: .\n\nH2: SQL variables and field filters\n\nL1: .\nL1: .\nL1: .\nL1: .\n-\n\nH2: SQL syntax errors\n\nFor some common error messages, see .\n\nH2: Working with JSON in SQL\n\nUsing the ? operator for working with JSON in SQL may cause queries to fail. On PostgreSQL, you can use ?? instead.\n\nH2: Are you still stuck?\n\nIf you can’t solve your problem using the troubleshooting guides:\n\nL1: Search or ask the .\nL1: Search for .\nL1: Hire a {:target=\"\\_blank\"}.",
+  "children": [],
+  "path": "troubleshooting-guide/sql.md"
+}

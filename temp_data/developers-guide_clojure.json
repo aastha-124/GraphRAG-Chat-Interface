@@ -1,0 +1,7 @@
+{
+  "name": "clojure",
+  "type": "file",
+  "content": "---\ntitle: Working with Clojure\n---\n\nH1: Working with Clojure\n\nCheck out . It's free online.\n\nIf you don't feel like reading a whole book,  is another good starting point.",
+  "children": [],
+  "path": "developers-guide/clojure.md"
+}

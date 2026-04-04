@@ -1,0 +1,7 @@
+{
+  "name": "tools",
+  "type": "file",
+  "content": "---\ntitle: Admin tools\nredirect_from:\nL1: /docs/latest/enterprise-guide/tools\n---\n\nH1: Admin tools\n\nThe Admin Tools tab contains features for troubleshooting. To get to the Admin tools sections, go to the top right of the screen and click on the gear icon  Admin settings  Tools.\n\nH2: Question error logs\n\n{% include plans-blockquote.html feature=\"Question error logs\" %}\n\nMetabase will list the questions that returned errors when last run, including the:\n\nL1: Error message,\nL1: Database that returned the error,\nL1: Collection that houses the question that errored.\n\nYou can select and rerun multiple questions at a time while you troubleshoot to see whether you've resolved their errors.\n\nH2: Model caching logs\n\nHere you can view the:\n\nL1: being persisted\nL1: The status of the last model query refresh\nL1: When the model was last refreshed\nL1: And who created the persisted model\n\nYou can also click the refresh icon to rerun the model's query to update its results.",
+  "children": [],
+  "path": "usage-and-performance-tools/tools.md"
+}

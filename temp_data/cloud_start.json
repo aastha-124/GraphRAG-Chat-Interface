@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: Metabase Cloud\nversion: latest\nhas_magic_breadcrumbs: true\nshow_category_breadcrumb: true\nshow_title_breadcrumb: false\ncategory: \"Cloud\"\nredirect_from:\nL1: /cloud/docs\n---\n\nH1: Metabase Cloud\n\nMetabase Cloud is what we call our hosted service for our , , and  plans. We deal with running your Metabase server for you, manage uptime and backups, and handle all the upgrades so you're always on the latest version of Metabase.\n\nH2: Metabase Cloud documentation\n\nManage your Metabase Cloud instance, subscription, and billing via the .\n\nH3: Metabase Cloud overview\n\n-\n-\n-\n-\n-\n\nH3: Metabase Cloud settings\n\n-\n-\n-\n\nH3: Migrations\n\n-\n-\n-\n\nH3: Billing\n\n-\n-\n\nH2: Metabase Cloud contact\n\n-\n\nH2: Terms of service\n\n-",
+  "children": [],
+  "path": "cloud/start.md"
+}

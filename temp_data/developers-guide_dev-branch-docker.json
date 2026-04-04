@@ -1,0 +1,7 @@
+{
+  "name": "dev-branch-docker",
+  "type": "file",
+  "content": "---\ntitle: How to run a development branch of Metabase using Docker\n---\n\nH1: How to run a development branch of Metabase using Docker\n\nIf you want to run a branch of Metabase that's currently in development, the easiest way to get started is to use a pre-built Docker image. You can also .\n\nIf you're looking to download and run the latest official open source version of Metabase, check the .\n\nH2: Installing Docker\n\nThe only thing you’ll need to get started is Docker itself.\n\n-\n\nOR\n\nL1: If you like to install things via Homebrew:\n\n\n\nOnce Docker is installed, you’re ready to go.\n\nH2: Run a development branch to test or verify features\n\nfor a list of development branches that you can run via Docker.\n\n1. Open your terminal app of choice.\n\n2. Copy and paste this command, switching out <branch-name for the name of the branch you’d like to test:\n\n\n\n3. In your browser, navigate to http://localhost:3000, where you should see Metabase. It may take a minute or two to start up depending on your computer.\n\nNote: This will always start Metabase with a fresh database.\n\nH2: Pull and run the latest changes\n\nRun:\n\n\n\nThen:\n\n\n\nThe “latest” tag is not automatically upgraded on your local machine, so the above commands ensure that you’re pulling the latest changes.",
+  "children": [],
+  "path": "developers-guide/dev-branch-docker.md"
+}

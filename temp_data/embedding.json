@@ -1,0 +1,68 @@
+{
+  "name": "embedding",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "snippets",
+      "type": "directory",
+      "path": "embedding/snippets"
+    },
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "embedding/images"
+    },
+    {
+      "name": "sdk",
+      "type": "directory",
+      "path": "embedding/sdk"
+    },
+    {
+      "name": "interactive-ui-components",
+      "type": "file",
+      "path": "embedding/interactive-ui-components.md"
+    },
+    {
+      "name": "securing-embeds",
+      "type": "file",
+      "path": "embedding/securing-embeds.md"
+    },
+    {
+      "name": "introduction",
+      "type": "file",
+      "path": "embedding/introduction.md"
+    },
+    {
+      "name": "static-embedding-parameters",
+      "type": "file",
+      "path": "embedding/static-embedding-parameters.md"
+    },
+    {
+      "name": "public-links",
+      "type": "file",
+      "path": "embedding/public-links.md"
+    },
+    {
+      "name": "static-embedding",
+      "type": "file",
+      "path": "embedding/static-embedding.md"
+    },
+    {
+      "name": "interactive-embedding-quick-start-guide",
+      "type": "file",
+      "path": "embedding/interactive-embedding-quick-start-guide.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "embedding/start.md"
+    },
+    {
+      "name": "interactive-embedding",
+      "type": "file",
+      "path": "embedding/interactive-embedding.md"
+    }
+  ],
+  "path": "embedding"
+}

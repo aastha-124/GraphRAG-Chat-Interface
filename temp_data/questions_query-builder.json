@@ -1,0 +1,43 @@
+{
+  "name": "query-builder",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "expressions",
+      "type": "directory",
+      "path": "questions/query-builder/expressions"
+    },
+    {
+      "name": "summarizing-and-grouping",
+      "type": "file",
+      "path": "questions/query-builder/summarizing-and-grouping.md"
+    },
+    {
+      "name": "filters",
+      "type": "file",
+      "path": "questions/query-builder/filters.md"
+    },
+    {
+      "name": "editor",
+      "type": "file",
+      "path": "questions/query-builder/editor.md"
+    },
+    {
+      "name": "expressions-list",
+      "type": "file",
+      "path": "questions/query-builder/expressions-list.md"
+    },
+    {
+      "name": "join",
+      "type": "file",
+      "path": "questions/query-builder/join.md"
+    },
+    {
+      "name": "expressions",
+      "type": "file",
+      "path": "questions/query-builder/expressions.md"
+    }
+  ],
+  "path": "questions/query-builder"
+}

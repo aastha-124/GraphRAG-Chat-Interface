@@ -1,0 +1,7 @@
+{
+  "name": "emacs",
+  "type": "file",
+  "content": "---\ntitle: Developing Metabase with Emacs\n---\n\nH1: Developing Metabase with Emacs\n\n.dir-locals.el contains some Emacs Lisp that tells clojure-mode how to indent Metabase macros and which arguments are docstrings. Whenever this file is updated,\nEmacs will ask you if the code is safe to load. You can answer ! to save it as safe.\n\nBy default, Emacs will insert this code as a customization at the bottom of your init.el.\nYou'll probably want to tell Emacs to store customizations in a different file. Add the following to your init.el:\n\n",
+  "children": [],
+  "path": "developers-guide/emacs.md"
+}

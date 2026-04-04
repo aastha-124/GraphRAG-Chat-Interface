@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: Actions overview\nredirect_from:\nL1: /docs/latest/actions\n---\n\nH1: Actions overview\n\n!\n\nActions let you write parameterized SQL that can then be attached to buttons, clicks, or even added on the page as form elements.\n\n##\n\nUse actions to update your data based on user input or values on the page.\n\n##\n\nMetabase will create basic actions that auto-track a model's schema.\n\n##\n\nWrite SQL to create new actions.\n\n##\n\nAdd actions on dashboards as buttons that you can pass filter values to.",
+  "children": [],
+  "path": "actions/start.md"
+}

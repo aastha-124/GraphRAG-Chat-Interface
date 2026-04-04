@@ -1,0 +1,13 @@
+{
+  "name": "components",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "metabase",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/quickstart-cli/components/metabase"
+    }
+  ],
+  "path": "embedding/sdk/snippets/quickstart-cli/components"
+}

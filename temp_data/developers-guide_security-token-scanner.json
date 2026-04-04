@@ -1,0 +1,7 @@
+{
+  "name": "security-token-scanner",
+  "type": "file",
+  "content": "H1: Security Token Scanner\n\nSecurity token scanner detects potentially leaked API keys and secrets in the Metabase codebase. Runs automatically as a git precommit hook on staged files.\n\nH2: Usage\n\n\n\nH2: Token Types Detected\n\nL1: Airgap tokens (`airgap_`)\nL1: Dev tokens (`mb_dev_`, 64-char hex)\nL1: OpenAI API keys (`sk-`)\nL1: JWT/JWE tokens\nL1: GitHub tokens (`gh[pousr]_`)\nL1: Slack bot tokens (`xoxb-`)\nL1: AWS access keys (`AKIA`)\n\nThe scanner uses .gitignore to filter files and will block commits containing detected tokens.\n\n\nH2: False positives\n\nIf the scanner flags a non-token string, you should exclude the literal token string by adding it to: mage/resources/token_scanner/token_whitelist.txt.\n\n\n\n\nH2: Bypassing (not recommended)\n\n",
+  "children": [],
+  "path": "developers-guide/security-token-scanner.md"
+}

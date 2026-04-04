@@ -1,0 +1,98 @@
+{
+  "name": "configuring-metabase",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "configuring-metabase/images"
+    },
+    {
+      "name": "log-configuration",
+      "type": "file",
+      "path": "configuring-metabase/log-configuration.md"
+    },
+    {
+      "name": "email",
+      "type": "file",
+      "path": "configuring-metabase/email.md"
+    },
+    {
+      "name": "customizing-jetty-webserver",
+      "type": "file",
+      "path": "configuring-metabase/customizing-jetty-webserver.md"
+    },
+    {
+      "name": "settings",
+      "type": "file",
+      "path": "configuring-metabase/settings.md"
+    },
+    {
+      "name": "environment-variables",
+      "type": "file",
+      "path": "configuring-metabase/environment-variables.md"
+    },
+    {
+      "name": "localization",
+      "type": "file",
+      "path": "configuring-metabase/localization.md"
+    },
+    {
+      "name": "caching",
+      "type": "file",
+      "path": "configuring-metabase/caching.md"
+    },
+    {
+      "name": "setting-up-metabase",
+      "type": "file",
+      "path": "configuring-metabase/setting-up-metabase.md"
+    },
+    {
+      "name": "slack",
+      "type": "file",
+      "path": "configuring-metabase/slack.md"
+    },
+    {
+      "name": "timezones",
+      "type": "file",
+      "path": "configuring-metabase/timezones.md"
+    },
+    {
+      "name": "appearance",
+      "type": "file",
+      "path": "configuring-metabase/appearance.md"
+    },
+    {
+      "name": "webhooks",
+      "type": "file",
+      "path": "configuring-metabase/webhooks.md"
+    },
+    {
+      "name": "fonts",
+      "type": "file",
+      "path": "configuring-metabase/fonts.md"
+    },
+    {
+      "name": "config-template",
+      "type": "file",
+      "path": "configuring-metabase/config-template.md"
+    },
+    {
+      "name": "config-file",
+      "type": "file",
+      "path": "configuring-metabase/config-file.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "configuring-metabase/start.md"
+    },
+    {
+      "name": "custom-maps",
+      "type": "file",
+      "path": "configuring-metabase/custom-maps.md"
+    }
+  ],
+  "path": "configuring-metabase"
+}

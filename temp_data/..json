@@ -1,0 +1,103 @@
+{
+  "name": "docs",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "databases",
+      "type": "directory",
+      "path": "databases"
+    },
+    {
+      "name": "people-and-groups",
+      "type": "directory",
+      "path": "people-and-groups"
+    },
+    {
+      "name": "util",
+      "type": "directory",
+      "path": "util"
+    },
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "images"
+    },
+    {
+      "name": "embedding",
+      "type": "directory",
+      "path": "embedding"
+    },
+    {
+      "name": "permissions",
+      "type": "directory",
+      "path": "permissions"
+    },
+    {
+      "name": "dashboards",
+      "type": "directory",
+      "path": "dashboards"
+    },
+    {
+      "name": "cloud",
+      "type": "directory",
+      "path": "cloud"
+    },
+    {
+      "name": "exploration-and-organization",
+      "type": "directory",
+      "path": "exploration-and-organization"
+    },
+    {
+      "name": "actions",
+      "type": "directory",
+      "path": "actions"
+    },
+    {
+      "name": "configuring-metabase",
+      "type": "directory",
+      "path": "configuring-metabase"
+    },
+    {
+      "name": "developers-guide",
+      "type": "directory",
+      "path": "developers-guide"
+    },
+    {
+      "name": "usage-and-performance-tools",
+      "type": "directory",
+      "path": "usage-and-performance-tools"
+    },
+    {
+      "name": "data-modeling",
+      "type": "directory",
+      "path": "data-modeling"
+    },
+    {
+      "name": "troubleshooting-guide",
+      "type": "directory",
+      "path": "troubleshooting-guide"
+    },
+    {
+      "name": "installation-and-operation",
+      "type": "directory",
+      "path": "installation-and-operation"
+    },
+    {
+      "name": "questions",
+      "type": "directory",
+      "path": "questions"
+    },
+    {
+      "name": "README",
+      "type": "file",
+      "path": "README.md"
+    },
+    {
+      "name": "CONTRIBUTING",
+      "type": "file",
+      "path": "CONTRIBUTING.md"
+    }
+  ],
+  "path": "."
+}

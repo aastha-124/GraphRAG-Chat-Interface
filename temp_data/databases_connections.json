@@ -1,0 +1,103 @@
+{
+  "name": "connections",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "snowflake",
+      "type": "file",
+      "path": "databases/connections/snowflake.md"
+    },
+    {
+      "name": "sparksql",
+      "type": "file",
+      "path": "databases/connections/sparksql.md"
+    },
+    {
+      "name": "druid",
+      "type": "file",
+      "path": "databases/connections/druid.md"
+    },
+    {
+      "name": "presto",
+      "type": "file",
+      "path": "databases/connections/presto.md"
+    },
+    {
+      "name": "mariadb",
+      "type": "file",
+      "path": "databases/connections/mariadb.md"
+    },
+    {
+      "name": "mysql",
+      "type": "file",
+      "path": "databases/connections/mysql.md"
+    },
+    {
+      "name": "vertica",
+      "type": "file",
+      "path": "databases/connections/vertica.md"
+    },
+    {
+      "name": "oracle",
+      "type": "file",
+      "path": "databases/connections/oracle.md"
+    },
+    {
+      "name": "aws-rds",
+      "type": "file",
+      "path": "databases/connections/aws-rds.md"
+    },
+    {
+      "name": "databricks",
+      "type": "file",
+      "path": "databases/connections/databricks.md"
+    },
+    {
+      "name": "athena",
+      "type": "file",
+      "path": "databases/connections/athena.md"
+    },
+    {
+      "name": "clickhouse",
+      "type": "file",
+      "path": "databases/connections/clickhouse.md"
+    },
+    {
+      "name": "postgresql",
+      "type": "file",
+      "path": "databases/connections/postgresql.md"
+    },
+    {
+      "name": "redshift",
+      "type": "file",
+      "path": "databases/connections/redshift.md"
+    },
+    {
+      "name": "starburst",
+      "type": "file",
+      "path": "databases/connections/starburst.md"
+    },
+    {
+      "name": "sql-server",
+      "type": "file",
+      "path": "databases/connections/sql-server.md"
+    },
+    {
+      "name": "bigquery",
+      "type": "file",
+      "path": "databases/connections/bigquery.md"
+    },
+    {
+      "name": "sqlite",
+      "type": "file",
+      "path": "databases/connections/sqlite.md"
+    },
+    {
+      "name": "mongodb",
+      "type": "file",
+      "path": "databases/connections/mongodb.md"
+    }
+  ],
+  "path": "databases/connections"
+}

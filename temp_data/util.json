@@ -1,0 +1,18 @@
+{
+  "name": "util",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "resources",
+      "type": "directory",
+      "path": "util/resources"
+    },
+    {
+      "name": "README",
+      "type": "file",
+      "path": "util/README.md"
+    }
+  ],
+  "path": "util"
+}

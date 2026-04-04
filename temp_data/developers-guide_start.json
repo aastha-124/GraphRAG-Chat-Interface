@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: \"Developer Guide\"\nredirect_from:\nL1: /docs/latest/developers-guide\n---\n\nH1: Developer Guide\n\nThis guide contains detailed information on how to work on Metabase codebase.\n\nH2: Contributing\n\n-\n\nH2: Setup and build\n\n-\n-\n-\n\nH2: Working with the code\n\n-\n-\n-\n-\n-\n\nH2: Testing\n\n-\n-\n\nH2: API documentation\n\n-\n-\n-\n-\n\nH2: Database drivers\n\n-\n-\n\nH2: Metabase documentation\n\n-\n\nH2: Releases\n\n-",
+  "children": [],
+  "path": "developers-guide/start.md"
+}

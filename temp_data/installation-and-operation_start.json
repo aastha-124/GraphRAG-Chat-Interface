@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: \"Installation and operation overview\"\n---\n\nH1: Installation and operation overview\n\nThe birth, care, and feeding of your Metabase.\n\n##\n\nOptions for installing Metabase.\n\n##\n\nIf you started using Metabase with the default, H2 application database, here's how to migrate your data to a production-ready database.\n\n##\n\nUse environment variables to set up your application database.\n\n##\n\nHow to back up your Metabase data: questions, dashboards, and other application data.\n\n##\n\nHow to safely upgrade your Metabase.\n\n##\n\nTry out your changes before deploying to production.\n\n##\n\nExport your questions, dashboards, and more as YAML files that you can check into version control.\n\n##\n\nMonitor your Metabase with JMX.\n\n##\n\nExport Metabase metrics for viewing with Prometheus.\n\n##\n\nRest in peace, Internet Explorer.\n\nH2: .\n\nWe collect anonymous Metabase usage data to improve the product. We don't collect your data.\n\n##\n\nNotes on Metabase's accessibility.\n\n##\n\nMetabase's CLI.\n\n---\n\nIf you’d like more technical resources to set up your data stack with Metabase, connect with a .",
+  "children": [],
+  "path": "installation-and-operation/start.md"
+}

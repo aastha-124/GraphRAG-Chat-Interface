@@ -1,0 +1,113 @@
+{
+  "name": "developers-guide",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "drivers",
+      "type": "directory",
+      "path": "developers-guide/drivers"
+    },
+    {
+      "name": "versioning",
+      "type": "file",
+      "path": "developers-guide/versioning.md"
+    },
+    {
+      "name": "dev-branch-docker",
+      "type": "file",
+      "path": "developers-guide/dev-branch-docker.md"
+    },
+    {
+      "name": "community-drivers",
+      "type": "file",
+      "path": "developers-guide/community-drivers.md"
+    },
+    {
+      "name": "security-token-scanner",
+      "type": "file",
+      "path": "developers-guide/security-token-scanner.md"
+    },
+    {
+      "name": "emacs",
+      "type": "file",
+      "path": "developers-guide/emacs.md"
+    },
+    {
+      "name": "driver-changelog",
+      "type": "file",
+      "path": "developers-guide/driver-changelog.md"
+    },
+    {
+      "name": "clojure",
+      "type": "file",
+      "path": "developers-guide/clojure.md"
+    },
+    {
+      "name": "e2e-tests",
+      "type": "file",
+      "path": "developers-guide/e2e-tests.md"
+    },
+    {
+      "name": "visual-studio-code",
+      "type": "file",
+      "path": "developers-guide/visual-studio-code.md"
+    },
+    {
+      "name": "devenv",
+      "type": "file",
+      "path": "developers-guide/devenv.md"
+    },
+    {
+      "name": "visual-tests",
+      "type": "file",
+      "path": "developers-guide/visual-tests.md"
+    },
+    {
+      "name": "mbql-library-changelog",
+      "type": "file",
+      "path": "developers-guide/mbql-library-changelog.md"
+    },
+    {
+      "name": "build",
+      "type": "file",
+      "path": "developers-guide/build.md"
+    },
+    {
+      "name": "internationalization",
+      "type": "file",
+      "path": "developers-guide/internationalization.md"
+    },
+    {
+      "name": "frontend",
+      "type": "file",
+      "path": "developers-guide/frontend.md"
+    },
+    {
+      "name": "docs",
+      "type": "file",
+      "path": "developers-guide/docs.md"
+    },
+    {
+      "name": "code-reviews",
+      "type": "file",
+      "path": "developers-guide/code-reviews.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "developers-guide/start.md"
+    },
+    {
+      "name": "api-changelog",
+      "type": "file",
+      "path": "developers-guide/api-changelog.md"
+    },
+    {
+      "name": "mage",
+      "type": "file",
+      "path": "developers-guide/mage.md"
+    }
+  ],
+  "path": "developers-guide"
+}

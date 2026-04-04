@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: \"Configuration overview\"\nredirect_from:\nL1: /docs/latest/configuring-metabase\n---\n\nH1: Configuration overview\n\n##\n\nA walkthrough of when you first boot up your Metabase.\n\n##\n\nSite name, report timezone, and more settings.\n\n##\n\nSet up email for  and .\n\n##\n\nSet up Slack for Alerts and Dashboard subscriptions.\n\n###\n\nSet up webhooks as notification channels for alerts.\n\n##\n\nConfigure Metabase on launch via environment variables.\n\n##\n\nOn self-hosted Pro and Enterprise plans, you can configure Metabase via a configuration file.\n\n##\n\nTell Metabase what to log.\n\n##\n\nGuidance on timezone settings.\n\n##\n\nSet language, datetime, and currency settings.\n\n##\n\nAllow people to upload data to collections.\n\n##\n\nCustomize colors, fonts, and other visual elements.\n\n##\n\nCache query results for faster loading times.\n\n##\n\nUpload custom maps to your Metabase.\n\n##\n\nSet SSL and port settings for the Jetty webserver.",
+  "children": [],
+  "path": "configuring-metabase/start.md"
+}

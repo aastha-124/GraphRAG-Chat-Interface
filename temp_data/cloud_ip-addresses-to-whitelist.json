@@ -1,0 +1,7 @@
+{
+  "name": "ip-addresses-to-whitelist",
+  "type": "file",
+  "content": "---\ntitle: \"IP addresses to whitelist\"\nversion: latest\nhas_magic_breadcrumbs: true\nshow_category_breadcrumb: true\nshow_title_breadcrumb: true\ncategory: \"Cloud\"\nlayout: new-docs\nredirect_from:\nL1: /cloud/docs/ip-addresses-to-whitelist\n---\n\nH1: IP addresses to whitelist\n\nSince we host your Metabase for you, you may need to add our IP addresses to the whitelist for your security group or firewall rules so they don't block calls from your Metabase Cloud to your connected databases.\n\nHere are the IP addresses we use in each region.\n\nH2: United States (North Virginia)\n\n\n\nH2: Europe (Frankfurt)\n\n\n\nH2: Asia Pacific (Singapore)\n\n\n\nH2: South America (São Paulo)\n\n\n\nH2: Changing regions\n\nTo change regions, check out .",
+  "children": [],
+  "path": "cloud/ip-addresses-to-whitelist.md"
+}

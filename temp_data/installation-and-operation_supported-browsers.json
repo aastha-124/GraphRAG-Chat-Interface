@@ -1,0 +1,7 @@
+{
+  "name": "supported-browsers",
+  "type": "file",
+  "content": "---\ntitle: Supported browsers\nredirect_from:\nL1: /docs/latest/administration-guide/supported-browsers\n---\n\nH1: Supported browsers\n\nWe try our best to make sure Metabase works in as many browsers as possible, but as this is the Internet, there may be little quirks from time to time in different settings. We believe Metabase works on these versions of these browsers and will attempt to fix specific bugs if any are found:\n\nL1: Chrome (v70+)\nL1: Firefox (v68+)\nL1: Microsoft Edge (v17+)\nL1: Safari (v11+)\n\nMetabase may run perfectly well on older versions of these browsers or on specific browsers not listed above, but your mileage may vary. In particular, we ended support for IE11 in Metabase 0.40: it mostly still works, but you may see some unexpected behavior.\n\nWe recommend you use the most up-to-date browser you can.",
+  "children": [],
+  "path": "installation-and-operation/supported-browsers.md"
+}

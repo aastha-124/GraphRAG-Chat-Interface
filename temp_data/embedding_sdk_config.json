@@ -1,0 +1,7 @@
+{
+  "name": "config",
+  "type": "file",
+  "content": "---\ntitle: Embedded analytics SDK - config\n---\n\nH1: Embedded analytics SDK - config\n\n{% include plans-blockquote.html feature=\"Embedded analytics SDK\" sdk=true %}\n\nH2: Passing a configuration object to `MetabaseProvider`\n\nTo use the SDK in your app, you need to import the MetabaseProvider component and provide it with an authConfig object.\n\nH3: `MetabaseProvider`\n\nA component that configures the SDK and provides the Metabase SDK's context and theme.\n\nH4: API Reference\n\n-\n-\n\nH4: Example\n\n\n\nH4: Props\n\n{% include_file \"{{ dirname }}/api/snippets/MetabaseProviderProps.md\" snippet=\"properties\" %}\n\nH2: Global event handlers\n\nYou can listen for events by defining the eventHandlers prop for MetabaseProvider.\n\nH3: `SdkEventHandlersConfig`\n\nAccepts an object where each key is an event type and the corresponding value is the event handler function.\n\nH4: API Reference\n\n-\n\nH4: Example\n\n\nH4: Props\n\n{% include_file \"{{ dirname }}/api/snippets/SdkEventHandlersConfig.md\" snippet=\"properties\" %}\n\nH2: Reloading Metabase components\n\nIn case you need to reload a Metabase component, for example, your users modify your application data and that data is used to render a question in Metabase. If you embed this question and want to force Metabase to reload the question to show the latest data, you can do so by using the key prop to force a component to reload.\n\n",
+  "children": [],
+  "path": "embedding/sdk/config.md"
+}

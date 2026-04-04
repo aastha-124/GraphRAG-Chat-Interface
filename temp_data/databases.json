@@ -1,0 +1,63 @@
+{
+  "name": "databases",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "databases/images"
+    },
+    {
+      "name": "connections",
+      "type": "directory",
+      "path": "databases/connections"
+    },
+    {
+      "name": "ssl-certificates",
+      "type": "file",
+      "path": "databases/ssl-certificates.md"
+    },
+    {
+      "name": "danger-zone",
+      "type": "file",
+      "path": "databases/danger-zone.md"
+    },
+    {
+      "name": "ssh-tunnel",
+      "type": "file",
+      "path": "databases/ssh-tunnel.md"
+    },
+    {
+      "name": "encrypting-details-at-rest",
+      "type": "file",
+      "path": "databases/encrypting-details-at-rest.md"
+    },
+    {
+      "name": "uploads",
+      "type": "file",
+      "path": "databases/uploads.md"
+    },
+    {
+      "name": "sync-scan",
+      "type": "file",
+      "path": "databases/sync-scan.md"
+    },
+    {
+      "name": "connecting",
+      "type": "file",
+      "path": "databases/connecting.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "databases/start.md"
+    },
+    {
+      "name": "users-roles-privileges",
+      "type": "file",
+      "path": "databases/users-roles-privileges.md"
+    }
+  ],
+  "path": "databases"
+}

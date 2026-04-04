@@ -1,0 +1,7 @@
+{
+  "name": "config-template",
+  "type": "file",
+  "content": "---\ntitle: \"Metabase config file template\"\n---\n\nH1: Metabase config file template\n\nYou can generate the following config file template by changing into the top-level Metabase directory and running:\n\n\n\nThe template lists example database, user, and settings sections for the .\n\n\n",
+  "children": [],
+  "path": "configuring-metabase/config-template.md"
+}

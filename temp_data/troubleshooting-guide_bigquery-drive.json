@@ -1,0 +1,7 @@
+{
+  "name": "bigquery-drive",
+  "type": "file",
+  "content": "---\ntitle: Troubleshooting BigQuery and Google Drive connections in Metabase\n---\n\nH1: Troubleshooting BigQuery and Google Drive connections in Metabase\n\nexplains how to connect a BigQuery data source, including one that uses a file stored in Google Drive, like a Google Sheet (GSheets).\n\nH2: 403 Forbidden POST error\n\nIf you encounter an error that looks like this:\n\n\n\nYou may have forgotten to  with the service account email. Once that's been fixed, that error should disappear and you'll be able to view and query your data source.\n\nH2: Further reading\n\n-",
+  "children": [],
+  "path": "troubleshooting-guide/bigquery-drive.md"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "data-modeling",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "data-modeling/images"
+    },
+    {
+      "name": "legacy-metrics",
+      "type": "file",
+      "path": "data-modeling/legacy-metrics.md"
+    },
+    {
+      "name": "metadata-editing",
+      "type": "file",
+      "path": "data-modeling/metadata-editing.md"
+    },
+    {
+      "name": "field-types",
+      "type": "file",
+      "path": "data-modeling/field-types.md"
+    },
+    {
+      "name": "json-unfolding",
+      "type": "file",
+      "path": "data-modeling/json-unfolding.md"
+    },
+    {
+      "name": "model-persistence",
+      "type": "file",
+      "path": "data-modeling/model-persistence.md"
+    },
+    {
+      "name": "models",
+      "type": "file",
+      "path": "data-modeling/models.md"
+    },
+    {
+      "name": "metrics",
+      "type": "file",
+      "path": "data-modeling/metrics.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "data-modeling/start.md"
+    },
+    {
+      "name": "formatting",
+      "type": "file",
+      "path": "data-modeling/formatting.md"
+    },
+    {
+      "name": "segments",
+      "type": "file",
+      "path": "data-modeling/segments.md"
+    }
+  ],
+  "path": "data-modeling"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "snippets",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "quickstart-with-sample-app",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/quickstart-with-sample-app"
+    },
+    {
+      "name": "config",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/config"
+    },
+    {
+      "name": "plugins",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/plugins"
+    },
+    {
+      "name": "appearance",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/appearance"
+    },
+    {
+      "name": "quickstart-cli",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/quickstart-cli"
+    },
+    {
+      "name": "quickstart",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/quickstart"
+    },
+    {
+      "name": "dashboards",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/dashboards"
+    },
+    {
+      "name": "collections",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/collections"
+    },
+    {
+      "name": "authentication",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/authentication"
+    },
+    {
+      "name": "next-js",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/next-js"
+    },
+    {
+      "name": "questions",
+      "type": "directory",
+      "path": "embedding/sdk/snippets/questions"
+    }
+  ],
+  "path": "embedding/sdk/snippets"
+}

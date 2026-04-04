@@ -1,0 +1,7 @@
+{
+  "name": "history",
+  "type": "file",
+  "content": "---\ntitle: History\n---\n\nH1: History\n\nFor questions, dashboards, and models, Metabase keeps a version history for the previous fifteen versions of that item. You can view changes, and revert to previous versions.\n\nH2: Viewing tracked changes\n\n1. Go to your question, dashboard, or model.\n2. Click the info icon.\n3. Click on the History tab.\n4. The History tab will display the item's history of up to 15 versions.\n\nMetabase will keep track of a version each time you save, move, revert, , or  an item.\n\nH2: Reverting to previous versions\n\n1. Go to your question, dashboard, or model.\n2. Click the info icon (an i in a circle).\n3. A sidebar will appear with up to fifteen previous versions.\n4. Click on the back arrow beside a version to revert your item to that point in time.",
+  "children": [],
+  "path": "exploration-and-organization/history.md"
+}

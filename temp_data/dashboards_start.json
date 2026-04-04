@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: Dashboards overview\nredirect_from:\nL1: /docs/latest/dashboards\n---\n\nH1: Dashboards overview\n\n!\n\n##\n\nLearn how to arrange tables, charts, and text cards on a dashboard.\n\n##\n\nAdd filters to dashboards to update tables and charts.\n\n##\n\nCustomize what happens when people click on a chart in your dashboard.\n\n##\n\nCombine multiple questions on a single chart.\n\n##\n\nSet up a dashboard to email or Slack its results on a schedule.\n\n##\n\nAdd action buttons to dashboards.",
+  "children": [],
+  "path": "dashboards/start.md"
+}

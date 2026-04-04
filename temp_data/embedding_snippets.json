@@ -1,0 +1,13 @@
+{
+  "name": "snippets",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "interactive-embedding-quick-start-guide",
+      "type": "directory",
+      "path": "embedding/snippets/interactive-embedding-quick-start-guide"
+    }
+  ],
+  "path": "embedding/snippets"
+}

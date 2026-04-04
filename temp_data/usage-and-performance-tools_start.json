@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: \"Tools overview\"\nredirect_from:\nL1: /docs/latest/usage-and-performance-tools\n---\n\nH1: Tools overview\n\nAdministration tools for managing your Metabase.\n\n##\n\nSee how people are using your Metabase.\n\n##\n\nView question error and model caching logs.",
+  "children": [],
+  "path": "usage-and-performance-tools/start.md"
+}

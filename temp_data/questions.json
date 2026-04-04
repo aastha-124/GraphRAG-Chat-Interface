@@ -1,0 +1,48 @@
+{
+  "name": "questions",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "native-editor",
+      "type": "directory",
+      "path": "questions/native-editor"
+    },
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "questions/images"
+    },
+    {
+      "name": "visualizations",
+      "type": "directory",
+      "path": "questions/visualizations"
+    },
+    {
+      "name": "query-builder",
+      "type": "directory",
+      "path": "questions/query-builder"
+    },
+    {
+      "name": "exporting-results",
+      "type": "file",
+      "path": "questions/exporting-results.md"
+    },
+    {
+      "name": "introduction",
+      "type": "file",
+      "path": "questions/introduction.md"
+    },
+    {
+      "name": "alerts",
+      "type": "file",
+      "path": "questions/alerts.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "questions/start.md"
+    }
+  ],
+  "path": "questions"
+}

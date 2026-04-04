@@ -1,0 +1,183 @@
+{
+  "name": "troubleshooting-guide",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "troubleshooting-guide/images"
+    },
+    {
+      "name": "proxies",
+      "type": "file",
+      "path": "troubleshooting-guide/proxies.md"
+    },
+    {
+      "name": "linked-filters",
+      "type": "file",
+      "path": "troubleshooting-guide/linked-filters.md"
+    },
+    {
+      "name": "notifications",
+      "type": "file",
+      "path": "troubleshooting-guide/notifications.md"
+    },
+    {
+      "name": "permissions",
+      "type": "file",
+      "path": "troubleshooting-guide/permissions.md"
+    },
+    {
+      "name": "error-message",
+      "type": "file",
+      "path": "troubleshooting-guide/error-message.md"
+    },
+    {
+      "name": "db-performance",
+      "type": "file",
+      "path": "troubleshooting-guide/db-performance.md"
+    },
+    {
+      "name": "db-connection",
+      "type": "file",
+      "path": "troubleshooting-guide/db-connection.md"
+    },
+    {
+      "name": "bugs",
+      "type": "file",
+      "path": "troubleshooting-guide/bugs.md"
+    },
+    {
+      "name": "running",
+      "type": "file",
+      "path": "troubleshooting-guide/running.md"
+    },
+    {
+      "name": "timezones",
+      "type": "file",
+      "path": "troubleshooting-guide/timezones.md"
+    },
+    {
+      "name": "sandboxing",
+      "type": "file",
+      "path": "troubleshooting-guide/sandboxing.md"
+    },
+    {
+      "name": "filters",
+      "type": "file",
+      "path": "troubleshooting-guide/filters.md"
+    },
+    {
+      "name": "requesting-new-features",
+      "type": "file",
+      "path": "troubleshooting-guide/requesting-new-features.md"
+    },
+    {
+      "name": "sql",
+      "type": "file",
+      "path": "troubleshooting-guide/sql.md"
+    },
+    {
+      "name": "sync-fingerprint-scan",
+      "type": "file",
+      "path": "troubleshooting-guide/sync-fingerprint-scan.md"
+    },
+    {
+      "name": "known-issues",
+      "type": "file",
+      "path": "troubleshooting-guide/known-issues.md"
+    },
+    {
+      "name": "cant-send-email",
+      "type": "file",
+      "path": "troubleshooting-guide/cant-send-email.md"
+    },
+    {
+      "name": "create-har-file",
+      "type": "file",
+      "path": "troubleshooting-guide/create-har-file.md"
+    },
+    {
+      "name": "ldap",
+      "type": "file",
+      "path": "troubleshooting-guide/ldap.md"
+    },
+    {
+      "name": "diagnostic-info",
+      "type": "file",
+      "path": "troubleshooting-guide/diagnostic-info.md"
+    },
+    {
+      "name": "index",
+      "type": "file",
+      "path": "troubleshooting-guide/index.md"
+    },
+    {
+      "name": "models",
+      "type": "file",
+      "path": "troubleshooting-guide/models.md"
+    },
+    {
+      "name": "data-permissions",
+      "type": "file",
+      "path": "troubleshooting-guide/data-permissions.md"
+    },
+    {
+      "name": "my-dashboard-is-slow",
+      "type": "file",
+      "path": "troubleshooting-guide/my-dashboard-is-slow.md"
+    },
+    {
+      "name": "timeout",
+      "type": "file",
+      "path": "troubleshooting-guide/timeout.md"
+    },
+    {
+      "name": "loading-from-h2",
+      "type": "file",
+      "path": "troubleshooting-guide/loading-from-h2.md"
+    },
+    {
+      "name": "docker",
+      "type": "file",
+      "path": "troubleshooting-guide/docker.md"
+    },
+    {
+      "name": "visualization",
+      "type": "file",
+      "path": "troubleshooting-guide/visualization.md"
+    },
+    {
+      "name": "bigquery-drive",
+      "type": "file",
+      "path": "troubleshooting-guide/bigquery-drive.md"
+    },
+    {
+      "name": "cant-see-tables",
+      "type": "file",
+      "path": "troubleshooting-guide/cant-see-tables.md"
+    },
+    {
+      "name": "cant-log-in",
+      "type": "file",
+      "path": "troubleshooting-guide/cant-log-in.md"
+    },
+    {
+      "name": "server-logs",
+      "type": "file",
+      "path": "troubleshooting-guide/server-logs.md"
+    },
+    {
+      "name": "saml",
+      "type": "file",
+      "path": "troubleshooting-guide/saml.md"
+    },
+    {
+      "name": "cant-view-or-edit",
+      "type": "file",
+      "path": "troubleshooting-guide/cant-view-or-edit.md"
+    }
+  ],
+  "path": "troubleshooting-guide"
+}

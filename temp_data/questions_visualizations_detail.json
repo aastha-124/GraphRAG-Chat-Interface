@@ -1,0 +1,7 @@
+{
+  "name": "detail",
+  "type": "file",
+  "content": "---\ntitle: Detail\nredirect_from:\nL1: /docs/latest/questions/sharing/visualizations/detail\n---\n\nH1: Detail\n\nThe Detail visualization shows a single result record (row) in an easy-to-read, two-column display.\n\n!\n\nYou can cycle through records using the arrow buttons.",
+  "children": [],
+  "path": "questions/visualizations/detail.md"
+}

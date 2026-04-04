@@ -1,0 +1,7 @@
+{
+  "name": "application",
+  "type": "file",
+  "content": "---\ntitle: Application permissions\nredirect_from:\nL1: /docs/latest/administration-guide/application-permissions\n---\n\nH1: Application permissions\n\n{% include plans-blockquote.html feature=\"Application permissions\" %}\n\nApplication settings are useful for granting groups access to some, but not all, of Metabase's administrative features.\n\nTo set application permissions, got to the top right of the screen and click on the gear icon  Admin settings  Permissions  Application.\n\nH2: Settings access\n\nSettings access defines which groups can view and edit the settings under the Admin  Settings tab. These settings include:\n\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n\nH2: Monitoring access\n\nMonitoring access sets permissions for the following:\n\n-\n-\n\nH2: Subscriptions and alerts\n\nThis setting determines who can set up:\n\n-\n-\n\nPeople will need to be in groups with either view or edit access to the collection that contains the dashboard or question in order to set up alerts. See .",
+  "children": [],
+  "path": "permissions/application.md"
+}

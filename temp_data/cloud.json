@@ -1,0 +1,68 @@
+{
+  "name": "cloud",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "cloud/images"
+    },
+    {
+      "name": "migrate",
+      "type": "directory",
+      "path": "cloud/migrate"
+    },
+    {
+      "name": "storage",
+      "type": "file",
+      "path": "cloud/storage.md"
+    },
+    {
+      "name": "accounts-and-billing",
+      "type": "file",
+      "path": "cloud/accounts-and-billing.md"
+    },
+    {
+      "name": "change-region",
+      "type": "file",
+      "path": "cloud/change-region.md"
+    },
+    {
+      "name": "cloud-vs-self-hosting",
+      "type": "file",
+      "path": "cloud/cloud-vs-self-hosting.md"
+    },
+    {
+      "name": "limitations",
+      "type": "file",
+      "path": "cloud/limitations.md"
+    },
+    {
+      "name": "custom-domain",
+      "type": "file",
+      "path": "cloud/custom-domain.md"
+    },
+    {
+      "name": "how-billing-works",
+      "type": "file",
+      "path": "cloud/how-billing-works.md"
+    },
+    {
+      "name": "google-sheets",
+      "type": "file",
+      "path": "cloud/google-sheets.md"
+    },
+    {
+      "name": "ip-addresses-to-whitelist",
+      "type": "file",
+      "path": "cloud/ip-addresses-to-whitelist.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "cloud/start.md"
+    }
+  ],
+  "path": "cloud"
+}

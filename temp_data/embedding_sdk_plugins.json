@@ -1,0 +1,7 @@
+{
+  "name": "plugins",
+  "type": "file",
+  "content": "---\ntitle: Embedded analytics SDK - plugins\n---\n\nH1: Embedded analytics SDK - plugins\n\n{% include plans-blockquote.html feature=\"Embedded analytics SDK\" sdk=true %}\n\nThe Metabase Embedded analytics SDK supports plugins to customize the behavior of components. These plugins can be used in a global context or on a per-component basis.\n\nH2: Global plugins\n\nTo use a plugin globally, add the plugin to the MetabaseProvider's pluginsConfig prop:\n\n\n\nH2: Component plugins\n\nTo use a plugin on a per-component basis, pass the plugin as a prop to the component:\n\n\n\nH2: Further reading\n\n-\n-",
+  "children": [],
+  "path": "embedding/sdk/plugins.md"
+}

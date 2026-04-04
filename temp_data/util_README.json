@@ -1,0 +1,7 @@
+{
+  "name": "README",
+  "type": "file",
+  "content": "H1: Doc tools\n\nScripts for generating docs.\n\nH2: Generate docs for keyboard shortcuts\n\nFrom this directory, run:\n\n\n\nThen:\n\n\nDocs will be written to:\n",
+  "children": [],
+  "path": "util/README.md"
+}

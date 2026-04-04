@@ -1,0 +1,7 @@
+{
+  "name": "timeout",
+  "type": "file",
+  "content": "---\ntitle: Troubleshooting connection timeouts\n---\n\nH1: Troubleshooting connection timeouts\n\nIf your queries are hanging or timing out, the problem could be coming from your:\n\n-\nL1: Load balancer\nL1: Reverse proxy server (e.g., Nginx)\nL1: Jetty\nL1: Cloud service\n\nH2: Resources for common deployments\n\nFixes for timeout problems will depend on your specific setup. These resources may help:\n\nL1: [Jetty connectors][configuring-jetty]\nL1: [EC2 Troubleshooting][ec2-troubleshooting]\nL1: [Elastic Load Balancing Connection Timeout Management][elb-timeout]\nL1: [App Engine: Dealing with DeadlineExceededErrors][app-engine-timeout]\n\nH2: Are you still stuck?\n\nIf you can’t solve your problem using the troubleshooting guides:\n\nL1: Search or ask the [Metabase community][discourse].\nL1: Search for [known bugs or limitations][known-issues].\n\n[app-engine-timeout]: https://cloud.google.com/appengine/articles/deadlineexceedederrors\n[configuring-jetty]: https://jetty.org/docs/jetty/12/operations-guide/protocols/index.html\n[discourse]: https://discourse.metabase.com/\n[ec2-troubleshooting]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html\n[elb-timeout]: https://aws.amazon.com/blogs/aws/elb-idle-timeout-control/\n[known-issues]: ./known-issues.md",
+  "children": [],
+  "path": "troubleshooting-guide/timeout.md"
+}

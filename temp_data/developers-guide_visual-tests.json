@@ -1,0 +1,7 @@
+{
+  "name": "visual-tests",
+  "type": "file",
+  "content": "---\ntitle: Visual Tests\n---\n\nH1: Visual Tests\n\nWe use  with Storybook for visual tests. Loki captures snapshots from selected stories and creates PNG references in ./loki/references folder.\n\nH2: Local machine\n\nBefore running Loki tests locally, ensure that both Storybook and Docker are running.\n\nH3: Commands\n\nL1: Run Visual Tests: `yarn test-visual:loki`\nL1: Update failing snapshots: `yarn test-visual:loki-approve-diff`\nL1: Generate an HTML Report: `yarn test-visual:loki-report`\nL1: Generate and Open Report: `yarn test-visual:loki-report-open`\n\nH2: CI\n\nVisual tests are automatically triggered on pull requests. The Loki CI job builds the Storybook, captures new snapshots, and compares them with the references. If there are differences, the \"Loki Visual Regression Testing\" check will fail.\n\nTo view the visual diff report, open the failed job page, go to the Summary section, and download the loki-report artifact.\n\nIf the differences are intentional or caused by a flake, update the reference snapshots by adding the loki-update label to the pull request.\n\nH2: Adding new tests\n\nAdding new test is as simple as adding new stories. As of today, we use visual tests only for charts, however, you can use it for any other stories. Make sure the storiesFilter value in loki.config.js includes the stories you want to have as visual tests.",
+  "children": [],
+  "path": "developers-guide/visual-tests.md"
+}

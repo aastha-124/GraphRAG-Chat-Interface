@@ -1,0 +1,7 @@
+{
+  "name": "privacy",
+  "type": "file",
+  "content": "---\ntitle: Privacy\nredirect_from:\nL1: /docs/latest/privacy\n---\n\nH1: Privacy\n\nH2: Do you need a Data Processing Agreement with Metabase to comply with GDPR?\n\nH3: Self-hosted\n\nIf you self-host your Metabase instance, we have no access to any of your data, UNLESS you opted in to give us [anonymized usage stats][information-collection]. Even in that case, Metabase doesn't gather any personally-identifiable data. As such, if you're self-hosting, we are not a data processor for the purposes of GDPR.\n\nH3: Metabase Cloud\n\nIf you're a  customer, your  include a Data Processing Agreement (DPA).\n\n[information-collection]: information-collection.md",
+  "children": [],
+  "path": "installation-and-operation/privacy.md"
+}

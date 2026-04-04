@@ -1,0 +1,7 @@
+{
+  "name": "docs",
+  "type": "file",
+  "content": "---\ntitle: Developing Metabase documentation\n---\n\nH1: Developing Metabase documentation\n\nNotes on writing docs for Metabase.\n\nH2: Linting markdown links\n\nYou can check for broken links in the  directory by running:\n\n\n\nThis command uses  to vet links in all of the markdown files in the  directory. We recommend writing the command's output to a file. E.links.,\n\n\n\nAlternatively, if you just want to check the in-product links to make sure they link to actual documents:\n\n\n\nYou can view both commands in the  file under scripts.\n\nH2: Updating API docs\n\nTo update an API endpoint description, you'll need to edit the comment in the .\n\nTo bring your changes into docs/latest/api-documentation, you'll need to open a separate PR. Check out a new branch from the current release branch, and run:\n\n\n\nH2: Style guide\n\nAncient ) that needs an update.",
+  "children": [],
+  "path": "developers-guide/docs.md"
+}

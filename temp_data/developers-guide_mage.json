@@ -1,0 +1,7 @@
+{
+  "name": "mage",
+  "type": "file",
+  "content": "H1: MAGE - Development Automation\n\nRun ./bin/mage to list your tasks. All of them support -h to learn more and show examples.\n\nAll tasks support a -h option and will print their usage info.\n\n\n\nH3: mage Autocomplete\n\nRun ./bin/mage setup-autocomplete and follow the instructions to setup autocomplete in your terminal.",
+  "children": [],
+  "path": "developers-guide/mage.md"
+}

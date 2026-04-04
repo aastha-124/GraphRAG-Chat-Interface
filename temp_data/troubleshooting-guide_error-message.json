@@ -1,0 +1,7 @@
+{
+  "name": "error-message",
+  "type": "file",
+  "content": "---\ntitle: Troubleshooting error messages\n---\n\nH1: Troubleshooting error messages\n\nAn error message can help you find the right troubleshooting guide. The exact wording depends on your database and Metabase version, so try to look for the closest match.\n\nH2: SQL editor\n\nSee if your error details contain any of:\n\nL1: .\nL1: .\nL1: .\n\nFor example, this SQL error tells you that the function DATEFROMPARTS does not work on a BigQuery database:\n\n!\n\nH2: Questions and dashboards\n\nL1: .\nL1: .\n\nH2: Are you still stuck?\n\nIf you can't find your error on this page:\n\nL1: Search or ask the .\nL1: Search for .",
+  "children": [],
+  "path": "troubleshooting-guide/error-message.md"
+}

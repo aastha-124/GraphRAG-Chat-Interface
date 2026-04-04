@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: Permissions overview\nredirect_from:\nL1: /docs/latest/permissions\n---\n\nH1: Permissions overview\n\nMetabase has a simple, but powerful permissions system.\n\n##\n\nGet a lay of the permissions land.\n\n##\n\nRestricting group access to databases, schemas, and tables.\n\n##\n\nGranting group access to collections of questions, dashboards, models, and sub-collections.\n\n##\n\nGranting group access to different Metabase features.\n\n##\n\nCreating data sandboxes to restrict access to rows and columns in tables.\n\n##\n\nOrganize snippets into folders that require permissions to view.\n\n##\n\nNotes on how permissions interact with dashboard subscriptions and alerts.\n\n##\n\nThe permissions tooling available for different embedding setups.",
+  "children": [],
+  "path": "permissions/start.md"
+}

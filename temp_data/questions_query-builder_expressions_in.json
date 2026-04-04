@@ -1,0 +1,7 @@
+{
+  "name": "in",
+  "type": "file",
+  "content": "---\ntitle: In\n---\n\nH1: In\n\nin compares values and returns true if value1 equals value2 (OR value3, etc., if specified).\n\nH2: Syntax\n\n\n\nvalue1 is the column or value to check.\n\nvalue2, ... is the list of columns or values to check.\n\nMetabase will return rows where the value1 equals value2 OR value3, etc. Matches must be exact (e.g., strings are case sensitive).\n\nFor example,\n\n\nwould return rows where [Category] is either Gadget or Widget.\n\n\nYou can choose multiple columns. For example, let's say you wanted to find records where [Title] or [Category] fields are equal to Gadget. You could write:\n\n\n\nH2: Related functions\n\nH3: SQL\n\nin works like SQL's in function.\n\nSo if you have the expression: in[title], \"Lightweight Wool Computer\", \"Aerodynamic Cotton Lamp\"), in SQL, it would be:\n\n\n\nBut under the hood, Metabase translates this IN expression to a WHERE clause that uses the OR operator:\n\n\n\nH2: Accepted data types\n\n| Data type | Works with in |\n| --------- | --------------- |\n| String    | ✅              |\n| Number    | ✅              |\n| Timestamp | ❌              |\n| Boolean   | ✅              |\n| JSON      | ❌              |",
+  "children": [],
+  "path": "questions/query-builder/expressions/in.md"
+}

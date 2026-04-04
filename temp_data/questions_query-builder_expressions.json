@@ -1,0 +1,98 @@
+{
+  "name": "expressions",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "datetimeadd",
+      "type": "file",
+      "path": "questions/query-builder/expressions/datetimeadd.md"
+    },
+    {
+      "name": "case",
+      "type": "file",
+      "path": "questions/query-builder/expressions/case.md"
+    },
+    {
+      "name": "converttimezone",
+      "type": "file",
+      "path": "questions/query-builder/expressions/converttimezone.md"
+    },
+    {
+      "name": "cumulative",
+      "type": "file",
+      "path": "questions/query-builder/expressions/cumulative.md"
+    },
+    {
+      "name": "sumif",
+      "type": "file",
+      "path": "questions/query-builder/expressions/sumif.md"
+    },
+    {
+      "name": "countif",
+      "type": "file",
+      "path": "questions/query-builder/expressions/countif.md"
+    },
+    {
+      "name": "substring",
+      "type": "file",
+      "path": "questions/query-builder/expressions/substring.md"
+    },
+    {
+      "name": "week",
+      "type": "file",
+      "path": "questions/query-builder/expressions/week.md"
+    },
+    {
+      "name": "datetimesubtract",
+      "type": "file",
+      "path": "questions/query-builder/expressions/datetimesubtract.md"
+    },
+    {
+      "name": "regexextract",
+      "type": "file",
+      "path": "questions/query-builder/expressions/regexextract.md"
+    },
+    {
+      "name": "concat",
+      "type": "file",
+      "path": "questions/query-builder/expressions/concat.md"
+    },
+    {
+      "name": "isempty",
+      "type": "file",
+      "path": "questions/query-builder/expressions/isempty.md"
+    },
+    {
+      "name": "isnull",
+      "type": "file",
+      "path": "questions/query-builder/expressions/isnull.md"
+    },
+    {
+      "name": "datetimediff",
+      "type": "file",
+      "path": "questions/query-builder/expressions/datetimediff.md"
+    },
+    {
+      "name": "in",
+      "type": "file",
+      "path": "questions/query-builder/expressions/in.md"
+    },
+    {
+      "name": "now",
+      "type": "file",
+      "path": "questions/query-builder/expressions/now.md"
+    },
+    {
+      "name": "offset",
+      "type": "file",
+      "path": "questions/query-builder/expressions/offset.md"
+    },
+    {
+      "name": "coalesce",
+      "type": "file",
+      "path": "questions/query-builder/expressions/coalesce.md"
+    }
+  ],
+  "path": "questions/query-builder/expressions"
+}

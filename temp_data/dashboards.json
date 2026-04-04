@@ -1,0 +1,53 @@
+{
+  "name": "dashboards",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "dashboards/images"
+    },
+    {
+      "name": "interactive",
+      "type": "file",
+      "path": "dashboards/interactive.md"
+    },
+    {
+      "name": "linked-filters",
+      "type": "file",
+      "path": "dashboards/linked-filters.md"
+    },
+    {
+      "name": "filters",
+      "type": "file",
+      "path": "dashboards/filters.md"
+    },
+    {
+      "name": "introduction",
+      "type": "file",
+      "path": "dashboards/introduction.md"
+    },
+    {
+      "name": "multiple-series",
+      "type": "file",
+      "path": "dashboards/multiple-series.md"
+    },
+    {
+      "name": "actions",
+      "type": "file",
+      "path": "dashboards/actions.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "dashboards/start.md"
+    },
+    {
+      "name": "subscriptions",
+      "type": "file",
+      "path": "dashboards/subscriptions.md"
+    }
+  ],
+  "path": "dashboards"
+}

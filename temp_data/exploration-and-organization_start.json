@@ -1,0 +1,7 @@
+{
+  "name": "start",
+  "type": "file",
+  "content": "---\ntitle: \"Organization overview\"\nredirect_from:\nL1: /docs/latest/exploration-and-organization\n---\n\nH1: Organization overview\n\nTools for finding things and keeping your Metabase organized.\n\n##\n\nFind data, explore questions and dashboards, and bookmark your favorites.\n\n##\n\nOrganize questions, dashboards, and models with collections.\n\n##\n\nA handy list of keyboard shortcuts to help you zip around Metabase.\n\n##\n\nView changes to a question, dashboard or model and revert to previous versions.\n\n##\n\nMove outdated outdated questions, models, and dashboards to trash, or delete them permanently.\n\n##\n\nDocumentation that helps you understand your data sources: tables, columns, metrics, and more.\n\n##\n\nAdd events to timelines to annotate charts.\n\n##\n\nX-rays are a fast and easy way to get automatic insights and explorations of your data.\n\n##\n\nAdmins can verify items to let people know the data is accurate and up to date.",
+  "children": [],
+  "path": "exploration-and-organization/start.md"
+}

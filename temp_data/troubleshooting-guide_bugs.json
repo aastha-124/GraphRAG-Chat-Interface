@@ -1,0 +1,7 @@
+{
+  "name": "bugs",
+  "type": "file",
+  "content": "---\ntitle: Reporting a bug\n---\n\nH1: Reporting a bug\n\nIf you come across something that looks like a bug, please start by searching our [GitHub issues][metabase-issues] to see if it has already been reported. If it has, please let us know you're experiencing the same issue by reacting with a thumbs up emoji or adding a comment to provide additional information.\n\nIf the bug has not yet been reported, go ahead and [open a bug report][metabase-file-bug]. The following information will help us reproduce your issue:\n\n1. Metabase server logs\n2. Javascript console logs\n3. Whether it can be reproduced on the sample database\n4. Your Metabase version\n5. Where Metabase is running (Docker image, Linux/Ubuntu, etc.)\n6. Which database you are using\n7. What browser version you are using\n8. Screenshots (if relevant)\n\n[metabase-file-bug]: https://github.com/metabase/metabase/issues/new/choose\n[metabase-issues]: ./known-issues.md#how-to-find-a-known-bug",
+  "children": [],
+  "path": "troubleshooting-guide/bugs.md"
+}

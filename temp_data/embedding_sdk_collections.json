@@ -1,0 +1,7 @@
+{
+  "name": "collections",
+  "type": "file",
+  "content": "---\ntitle: Embedded analytics SDK - collections\n---\n\nH1: Embedded analytics SDK - collections\n\n{% include plans-blockquote.html feature=\"Embedded analytics SDK\" sdk=true %}\n\nH2: Embedding a collection browser\n\nYou can embed Metabase's collection browser so that people can explore items in your Metabase from your application.\n\nH3: `CollectionBrowser`\n\nH4: API Reference\n-\n-\n\nH4: Example\n\n\n\nH4: Props\n\n{% include_file \"{{ dirname }}/api/snippets/CollectionBrowserProps.md\" snippet=\"properties\" %}\n\nH2: Hide the collection picker and hard code the collection you want people to save stuff to\n\nWith static questions, you set a specific collection as the collection people can save items to, so that they don't have bother picking a collection. To hard-code a collection:\n\n1. Set isSaveEnabled to true.\n2. Set targetCollection to the collection ID you want people to save items to.\n\nFor more options, see .",
+  "children": [],
+  "path": "embedding/sdk/collections.md"
+}

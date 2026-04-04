@@ -1,0 +1,128 @@
+{
+  "name": "installation-and-operation",
+  "type": "directory",
+  "content": "",
+  "children": [
+    {
+      "name": "images",
+      "type": "directory",
+      "path": "installation-and-operation/images"
+    },
+    {
+      "name": "configuring-application-database",
+      "type": "file",
+      "path": "installation-and-operation/configuring-application-database.md"
+    },
+    {
+      "name": "supported-browsers",
+      "type": "file",
+      "path": "installation-and-operation/supported-browsers.md"
+    },
+    {
+      "name": "monitoring-metabase",
+      "type": "file",
+      "path": "installation-and-operation/monitoring-metabase.md"
+    },
+    {
+      "name": "observability-with-prometheus",
+      "type": "file",
+      "path": "installation-and-operation/observability-with-prometheus.md"
+    },
+    {
+      "name": "serialization",
+      "type": "file",
+      "path": "installation-and-operation/serialization.md"
+    },
+    {
+      "name": "commands",
+      "type": "file",
+      "path": "installation-and-operation/commands.md"
+    },
+    {
+      "name": "running-metabase-on-docker",
+      "type": "file",
+      "path": "installation-and-operation/running-metabase-on-docker.md"
+    },
+    {
+      "name": "running-metabase-on-azure",
+      "type": "file",
+      "path": "installation-and-operation/running-metabase-on-azure.md"
+    },
+    {
+      "name": "privacy",
+      "type": "file",
+      "path": "installation-and-operation/privacy.md"
+    },
+    {
+      "name": "accessibility",
+      "type": "file",
+      "path": "installation-and-operation/accessibility.md"
+    },
+    {
+      "name": "information-collection",
+      "type": "file",
+      "path": "installation-and-operation/information-collection.md"
+    },
+    {
+      "name": "development-instance",
+      "type": "file",
+      "path": "installation-and-operation/development-instance.md"
+    },
+    {
+      "name": "running-metabase-on-podman",
+      "type": "file",
+      "path": "installation-and-operation/running-metabase-on-podman.md"
+    },
+    {
+      "name": "activating-the-enterprise-edition",
+      "type": "file",
+      "path": "installation-and-operation/activating-the-enterprise-edition.md"
+    },
+    {
+      "name": "creating-RDS-database-on-AWS",
+      "type": "file",
+      "path": "installation-and-operation/creating-RDS-database-on-AWS.md"
+    },
+    {
+      "name": "running-metabase-on-debian",
+      "type": "file",
+      "path": "installation-and-operation/running-metabase-on-debian.md"
+    },
+    {
+      "name": "migrating-from-h2",
+      "type": "file",
+      "path": "installation-and-operation/migrating-from-h2.md"
+    },
+    {
+      "name": "running-the-metabase-jar-file",
+      "type": "file",
+      "path": "installation-and-operation/running-the-metabase-jar-file.md"
+    },
+    {
+      "name": "start",
+      "type": "file",
+      "path": "installation-and-operation/start.md"
+    },
+    {
+      "name": "running-metabase-on-elastic-beanstalk",
+      "type": "file",
+      "path": "installation-and-operation/running-metabase-on-elastic-beanstalk.md"
+    },
+    {
+      "name": "backing-up-metabase-application-data",
+      "type": "file",
+      "path": "installation-and-operation/backing-up-metabase-application-data.md"
+    },
+    {
+      "name": "upgrading-metabase",
+      "type": "file",
+      "path": "installation-and-operation/upgrading-metabase.md"
+    },
+    {
+      "name": "installing-metabase",
+      "type": "file",
+      "path": "installation-and-operation/installing-metabase.md"
+    }
+  ],
+  "path": "installation-and-operation"
+}
